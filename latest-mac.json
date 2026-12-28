@@ -1,15 +1,15 @@
 {
   "platform": "macos",
   "arch": "arm64",
-  "release": "v055.4 r6 Mac",
-  "version_code": 55400601,
-  "bundle_version": "554006.101",
+  "release": "v055.4 r7",
+  "version_code": 55400701,
+  "bundle_version": "554007.101",
   "asset_name": "ExcelRelationTool_Mac_arm64.dmg",
-  "download_url": "https://github.com/SHUN912/ExcelRelationTool-Releases/releases/download/v055.4-r6/ExcelRelationTool_Mac_arm64.dmg",
-  "sha256": "9546d86cfe72747db936f6deba557707a2dbc8265e3fc93092931e0f3ecab4ca",
-  "size_bytes": 111713795,
+  "download_url": "https://github.com/SHUN912/ExcelRelationTool-Releases/releases/download/v055.4-r7/ExcelRelationTool_Mac_arm64.dmg",
+  "sha256": "99f3de672ed4f108012d865e32d349876f3f8f4784c8126e7b3159ff1d10d923",
+  "size_bytes": 112311880,
   "minimum_macos": "14.5",
   "notes": [
-    "修复经租整体类型实收、未收和已计入上月营收金额误包含手工开票账单的问题；关闭及调账统计口径保留。"
+    "功能三经销商名称优先精确匹配；未命中时提供相似候选和待检查清单，暂停正式报表输出，提示核实公共资料后重新运行。"
   ]
 }

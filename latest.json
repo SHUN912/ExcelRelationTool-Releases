@@ -1,15 +1,15 @@
 {
     "schema_version":  1,
-    "version":  "v055.4 r6",
-    "version_code":  554006,
-    "tag":  "v055.4-r6",
+    "version":  "v055.4 r7",
+    "version_code":  554007,
+    "tag":  "v055.4-r7",
     "published":  true,
     "mandatory":  false,
     "installer_name":  "ExcelRelationTool_Setup.exe",
-    "official_installer_url":  "https://github.com/SHUN912/ExcelRelationTool-Releases/releases/download/v055.4-r6/ExcelRelationTool_Setup.exe",
+    "official_installer_url":  "https://github.com/SHUN912/ExcelRelationTool-Releases/releases/download/v055.4-r7/ExcelRelationTool_Setup.exe",
     "installer_url":  "https://github.com/SHUN912/ExcelRelationTool-Releases/releases/latest/download/ExcelRelationTool_Setup.exe",
-    "sha256":  "2eacf68cd0ba818f95762da4a046d4857298b7bd166885e66e3c5b69161a62c9",
+    "sha256":  "5a594f5e828fcbcc9fb3ad236f634b15dae6c6b89c6c3d8bc016ffb780d02f3d",
     "release_notes":  [
-                          "修复经租整体类型实收、未收和已计入上月营收金额误包含手工开票账单的问题；关闭及调账统计口径保留。"
+                          "功能三经销商名称优先精确匹配；未命中时提供相似候选和待检查清单，暂停正式报表输出，提示核实公共资料后重新运行。"
                       ]
 }
